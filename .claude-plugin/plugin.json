@@ -1,0 +1,16 @@
+{
+  "name": "geoboom",
+  "displayName": "GEOboom",
+  "version": "1.0.0",
+  "description": "Publisher outreach for AI visibility and SEO: find the pages AI answers cite, pitch their publishers one by one, answer replies and keep the deals, from Claude.",
+  "author": { "name": "GEOboom", "email": "support@geoboom.io", "url": "https://www.geoboom.io" },
+  "homepage": "https://www.geoboom.io/docs/mcp",
+  "repository": "https://github.com/geoboom-io/claude-plugin",
+  "license": "MIT",
+  "keywords": ["link building", "AI visibility", "GEO", "SEO", "outreach", "brand mentions", "publishers"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://www.geoboom.io/docs/mcp",
+  "supportUrl": "https://www.geoboom.io/docs/mcp",
+  "privacyPolicyUrl": "https://www.geoboom.io/privacy",
+  "termsOfServiceUrl": "https://www.geoboom.io/terms"
+}

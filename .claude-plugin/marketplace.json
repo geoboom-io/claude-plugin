@@ -1,0 +1,15 @@
+{
+  "name": "geoboom",
+  "description": "GEOboom's plugin for Claude: publisher outreach for AI visibility and SEO.",
+  "owner": {
+    "name": "GEOboom",
+    "email": "support@geoboom.io"
+  },
+  "plugins": [
+    {
+      "name": "geoboom",
+      "source": "./",
+      "description": "Publisher outreach for AI visibility and SEO, run from Claude: prospects, pitches, replies and deals."
+    }
+  ]
+}
