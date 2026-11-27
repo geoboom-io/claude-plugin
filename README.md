@@ -28,6 +28,24 @@ Then ask things like:
 - "Which publishers replied, and what do they want?"
 - "The publisher agreed. Record the deal from the thread."
 
+## Results
+
+- **30 publisher offers in 10 days, for 10 minutes of the client's time.** That was 215 publishers contacted for a global IT services brand, with a 14% reply rate. [Case study](https://www.geoboom.io/case-studies/it-services-brand-mentions)
+- **Named 2nd in Google's AI Overview and 1st on Perplexity's shortlist.** It took one email and 18 days from pitch to live placement, and the placement cost $0.50 with no publisher fee. [Case study](https://www.geoboom.io/case-studies/growpad-ai-overview)
+- **38 publisher offers in 39 days, with DR 70+ sites from $60.** That came from 433 publishers contacted for a software studio, and 32 of the offers named a price. [Case study](https://www.geoboom.io/case-studies/software-studio-publisher-prices)
+
+## How it compares
+
+- [Best AI link building and outreach software: 7 tools compared](https://www.geoboom.io/blog/best-ai-link-building-outreach-software)
+- [10 best MCP servers for link building and outreach](https://www.geoboom.io/blog/best-mcp-servers-for-link-building)
+- [12 best GEO tools: track, create, earn mentions](https://www.geoboom.io/blog/best-geo-tools)
+
+### Learn more
+
+- [Link building MCP: outreach from Claude, ChatGPT or Cursor](https://www.geoboom.io/blog/link-building-mcp): a campaign run from chat, from an empty account to a recorded deal.
+- [GEOboom MCP docs](https://www.geoboom.io/docs/mcp): connecting, permissions, and every tool.
+- [How to rank in ChatGPT and AI Overviews: 7 steps](https://www.geoboom.io/blog/how-to-rank-in-chatgpt)
+
 ## Safety
 
 Claude asks before anything leaves GEOboom. That includes sending email, scheduling pitches, launching a campaign, spending credits, and publishing to WordPress. Every send carries an idempotency key, so a retry never sends twice. Tools that delete something are marked destructive.
