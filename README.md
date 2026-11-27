@@ -57,5 +57,5 @@ Some things can only be done in the GEOboom app: billing and buying credits or m
 The plugin itself contains no code and sends nothing anywhere: it is the connector's address, instructions (skills) and one command. Everything goes through the GEOboom connector, under the permissions an owner approved, as described in the [privacy policy](https://www.geoboom.io/privacy).
 
 - Documentation: https://www.geoboom.io/docs/mcp
-- Support: support@geoboom.io
+- Support: https://www.geoboom.io/support (support@geoboom.io)
 - Terms: https://www.geoboom.io/terms

@@ -1,7 +1,7 @@
 {
   "name": "geoboom",
   "displayName": "GEOboom",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Publisher outreach for AI visibility and SEO: find the pages AI answers cite, pitch their publishers one by one, answer replies and keep the deals, from Claude.",
   "author": {
     "name": "GEOboom",
@@ -22,7 +22,7 @@
   ],
   "icon": "./logo.png",
   "documentationUrl": "https://www.geoboom.io/docs/mcp",
-  "supportUrl": "mailto:support@geoboom.io",
+  "supportUrl": "https://www.geoboom.io/support",
   "privacyPolicyUrl": "https://www.geoboom.io/privacy",
   "termsOfServiceUrl": "https://www.geoboom.io/terms"
 }
