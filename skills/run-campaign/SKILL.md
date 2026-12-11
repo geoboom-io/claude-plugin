@@ -21,6 +21,10 @@ do shows up there, and the same rules apply.
 - **Thread**: a conversation with a publisher. See the work-inbox skill.
 - **Deal**: what was agreed with a publisher, and its placements. See the record-deals skill.
 
+If the tools take an `org` argument, this connection reaches several organisations (`orgs_list`
+names them). Settle with the user which one this is for before anything else, pass it on every
+call, and don't carry what you read in one into another.
+
 ## Start by looking
 
 Before changing anything, read where things stand:

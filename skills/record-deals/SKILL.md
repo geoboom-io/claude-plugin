@@ -9,6 +9,10 @@ A **deal** is what was agreed with a publisher: what each side gives (a placemen
 payment), the price, and its **placements**. A placement is a link or mention on a page, with
 its anchor and rel. GEOboom checks live placements every day.
 
+If the tools take an `org` argument, this connection reaches several organisations (`orgs_list`
+names them). Settle with the user which one this is for before anything else, pass it on every
+call, and don't carry what you read in one into another.
+
 ## The entry a publisher asked for
 
 When a publisher agrees to include the brand in an article, they need our entry:

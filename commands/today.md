@@ -3,6 +3,7 @@ description: What needs you in GEOboom today, and how the campaigns are doing
 ---
 
 Using the geoboom MCP tools, give me a short morning briefing. Only read; change and send nothing.
+If the tools take an `org` argument, do this for each organisation `orgs_list` names, under its own heading.
 
 1. `org_get`: credits available, and whether sending is paused for billing.
 2. `threads_list` with tab `need_action`: how many publisher threads are owed an answer, and the three most pressing, each in one line (who, what they want).
